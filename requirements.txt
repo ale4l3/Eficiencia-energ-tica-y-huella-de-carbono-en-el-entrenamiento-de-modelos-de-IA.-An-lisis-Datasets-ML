@@ -1,0 +1,15 @@
+# --- Análisis de Hardware IA y Eficiencia Energética ---
+
+# Manipulación y análisis de datos
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Entorno de desarrollo
+ipykernel>=6.20.0
+
+# Para ejecutar notebook
+jupyter
